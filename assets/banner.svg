@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E0D11" />
+      <stop offset="55%" stop-color="#12090B" />
+      <stop offset="100%" stop-color="#0B0708" />
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#FF334B" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FF334B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF334B" />
+      <stop offset="100%" stop-color="#FF7588" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="280" rx="22" fill="url(#bg)" stroke="#3D1C24" stroke-width="1.5" />
+  <rect width="1200" height="280" rx="22" fill="url(#glow)" />
+
+  <!-- Subtle Grid Lines -->
+  <g stroke="#FF334B" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="70" x2="1200" y2="70" />
+    <line x1="0" y1="140" x2="1200" y2="140" />
+    <line x1="0" y1="210" x2="1200" y2="210" />
+    <line x1="300" y1="0" x2="300" y2="280" />
+    <line x1="600" y1="0" x2="600" y2="280" />
+    <line x1="900" y1="0" x2="900" y2="280" />
+  </g>
+
+  <!-- Brand Mark on Right -->
+  <g transform="translate(1015, 76)">
+    <rect width="128" height="128" rx="30" fill="#240B10" stroke="#5C212E" stroke-width="2" />
+    <rect x="26" y="48" width="10" height="32" rx="5" fill="#FF334B" />
+    <rect x="43" y="34" width="10" height="60" rx="5" fill="#FF334B" />
+    <rect x="60" y="20" width="10" height="88" rx="5" fill="#FF334B" />
+    <rect x="77" y="34" width="10" height="60" rx="5" fill="#FF334B" />
+    <rect x="94" y="48" width="10" height="32" rx="5" fill="#FF334B" />
+  </g>
+
+  <!-- Studio Tag Pill -->
+  <rect x="64" y="50" width="212" height="30" rx="15" fill="#291117" stroke="#5E2230" stroke-width="1" />
+  <circle cx="84" cy="65" r="4.5" fill="#FF334B" />
+  <text x="98" y="70" fill="#FF7588" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">Dr.AD · AD STUDIO</text>
+
+  <!-- Main Heading -->
+  <text x="64" y="138" fill="#F8F1F2" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800">Sayed Ahmed</text>
+  <rect x="64" y="152" width="110" height="4" rx="2" fill="url(#accent)" />
+
+  <!-- Subtitle -->
+  <text x="64" y="188" fill="#D4B4BA" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600">
+    Systems, Full-Stack &amp; Assistive Tech Software Engineer
+  </text>
+
+  <!-- Stack Summary Line -->
+  <text x="64" y="224" fill="#A89196" font-family="Segoe UI, Consolas, monospace" font-size="14">
+    Rust · C# / WPF · C++ · TypeScript · Python · Native Android · Cloudflare Workers · Arabic NLU
+  </text>
+</svg>

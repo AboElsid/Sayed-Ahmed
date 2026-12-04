@@ -1,94 +1,110 @@
-<h1 align="center">Hi, I'm Sayed 👋</h1>
-<h3 align="center">Self-taught Software Engineer — Full-Stack & Systems Development</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Egypt-UTC+2-black?style=flat-square" />
-  <img src="https://img.shields.io/badge/Open%20to-Junior%20Roles-black?style=flat-square" />
-  <img src="https://img.shields.io/badge/Communication-Text%2FAsync-black?style=flat-square" />
-</p>
+<img src="assets/banner.svg" alt="Sayed Ahmed · Dr.AD - AD STUDIO" width="100%" />
 
----
+<br /><br />
 
-### About me
+[![Portfolio](https://img.shields.io/badge/Portfolio-dev.ad--studios.site-FF334B?style=for-the-badge&labelColor=161012&logo=googlechrome&logoColor=FF334B)](https://dev.ad-studios.site/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-adstudios-1E0D11?style=for-the-badge&logo=linkedin&logoColor=FF334B)](https://www.linkedin.com/in/adstudios)
+[![Email](https://img.shields.io/badge/Email-aboelsid00@gmail.com-1E0D11?style=for-the-badge&logo=gmail&logoColor=FF334B)](mailto:aboelsid00@gmail.com)
+[![Discord](https://img.shields.io/badge/Discord-ad__studios2-1E0D11?style=for-the-badge&logo=discord&logoColor=FF334B)](https://discord.com)
 
-I'm a self-taught developer — no formal degree, just years of independent projects and freelance work. First touched code around 2007, wrote my first real scripts in 2007/2008 (Lua scripting for MTA:SA multiplayer), got serious about software in 2013, and took my first paid freelance job in 2014.
+![Location](https://img.shields.io/badge/Egypt-UTC%2B2-2D141A?style=flat-square)
+![Availability](https://img.shields.io/badge/Open_to-Remote_Full--Time_%2F_Contract-B91C1C?style=flat-square)
+![Workflow](https://img.shields.io/badge/Communication-100%25_Written_%2F_Async-2D141A?style=flat-square)
+![Shipping Since](https://img.shields.io/badge/Paid_Work_Since-2014-2D141A?style=flat-square)
 
-My most ambitious project is **Mira**, a working assistive voice-recognition system for people with speech impairments, built solo from research to demo. I'm Hard of Hearing / Speech Impaired myself and work 100% through written/async channels (Slack, Discord, Docs, tickets) — I'm open to text-based interviews and live-captioned or chat-based evaluations.
-
-I'm currently looking for a **junior/entry-level role** where I can grow with real code review and mentorship.
-
----
-
-### 🔭 Flagship project
-
-**[Mira — Assistive Voice Interface for Impaired Speech](#)** · 2022–Present · Solo
-
-An interactive voice-command system for people with speech conditions (lisps, rhotacism, cleft palate, cerebral palsy) that mainstream recognition engines reject.
-
-- Phonetic-distance matching engine using weighted edit-distance across articulatory features, not exact word matches
-- Per-speaker consistency check to reduce false-positive triggers
-- Arabic-specific text normalization (diacritics, hamza, ta-marbuta), fully on-device for privacy
-- Lightweight C++ Windows taskbar UI for real-time status and voice control toggling
-- Connected to smart-home hardware (Broadlink IR, Tuya) and validated against a 28-case regression suite
-
-**Stack:** Python · C++ · Computational Phonetics · Broadlink IR · Tuya API
+</div>
 
 ---
 
-### 🛠️ Also building
+## 👋 About Me
 
-**[Marsa Matrouh](https://marsa-matrouh.site)** · Android app + edge backend · 2024–Present
+I'm **Sayed Ahmed** (`Dr.AD · AD STUDIO`) — a self-taught software engineer building **fast, native, offline-first software, edge backends, and assistive voice/captioning systems**.
 
-A full product built solo end-to-end: native Android client (Java) with offline caching and background workers, backed by a Cloudflare Workers/Hono/D1 edge API — plus an InstaPay-style QR payment flow secured with PBKDF2/AES-GCM.
+- Touched my first line of code in **2007**, shipped real multiplayer scripts in **2010** (Lua for MTA:SA), went all-in on software engineering in **2013**, and took my first paid freelance contract in **2014**.
+- Strongest at **deep, self-directed technical engineering** — taking complex products solo from architecture and low-level OS APIs (WASAPI, native Rust GPU UI, on-device ONNX/phonetic engines) to polished production releases.
+- Currently looking for a **Remote Full-Time or Contract** engineering team with strong code review and engineering culture.
 
-**Stack:** Java (Android) · TypeScript · Cloudflare Workers · Hono · D1 · R2
-
----
-
-### ⚙️ Tech I work with
-
-**Languages**
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3%2FSCSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Backend & Edge**
-![Cloudflare Workers](https://img.shields.io/badge/-Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Hono](https://img.shields.io/badge/-Hono-E36002?style=flat-square)
-![SQLite](https://img.shields.io/badge/-D1%20(SQLite)-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-**Mobile & Front-End**
-![Android](https://img.shields.io/badge/-Native%20Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Twig](https://img.shields.io/badge/-Twig-B8BB26?style=flat-square)
-
-**Other**
-Arabic NLU / computational phonetics · IoT device control (Broadlink IR, Tuya) · REST APIs · Web Crypto API
+> **♿ Accessibility & Async-First Workflow:**
+> I have a hearing impairment and do not take voice or video-call interviews. I operate 100% independently and at high velocity through written channels (GitHub, Slack, Discord, Docs, Tickets) and welcome **text-based interviews, async technical assessments, or live-captioned/chat evaluations**.
 
 ---
 
-### 🎮 Other notable work
+## 🚀 Flagship Shipped Products
 
-- **AD WATCH** — a large-scale commercial FiveM wearable-OS script (3 years): lock screen, control centre, app store, SOS/vitals, vehicle remote, SQL-backed multiplayer sync, 3-language support
-- Fully custom Tebex store templates (Twig, HTML/CSS/JS) for gaming communities — 4 years
-- A real-time in-game overlay detecting kills/deaths with a live mini scoreboard, built before general-purpose AI tools existed for this
-- An earthquake early-warning tool aggregating multiple seismic sources to estimate shake arrival time
-- Custom WordPress themes (PHP), a self-hosted movie streaming site with a custom video player, and many smaller scripts/tools
+### 1. [Mira Live](https://github.com/AboElsid/mira-live) · `Windows 11 & Android`
+> Real-time Arabic & English live captioning built for Discord calls, system audio, and everyday conversations — zero ads, zero paywalls, Obsidian Crimson UI.
+
+- **Windows Desktop (`C# / WPF / .NET 8`):** Captures Discord directly via **WASAPI Process Loopback**, full **System Audio**, or Microphone; supports on-device Moonshine ONNX, headless Chrome/Edge Web Speech (with custom **auto-recovery watchdog & draft rescue**), and Azure Speech; includes Floating Overlay mode, instant search, and `.srt` export.
+- **Native Android (`Kotlin`):** On-device offline Egyptian Arabic live captioning with adaptive noise filtering and unified Obsidian Crimson branding.
+- **Security:** Public `SHA256SUMS.txt` release verification & zero telemetry.
 
 ---
 
-### 📫 Reach me
+### 2. [AD-DM](https://github.com/AboElsid/AD-DM) · `Native Windows Download Manager`
+> Fast, native IDM alternative built in **Rust** with `yt-dlp`, `FFmpeg`, and Chrome/Edge browser integration.
 
-<p align="left">
-  <a href="https://dev.ad-studios.site/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-dev.ad--studios.site-black?style=flat-square" /></a>
-  <a href="https://www.linkedin.com/in/adstudios" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-adstudios-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:aboelsid00@gmail.com"><img src="https://img.shields.io/badge/Email-aboelsid00%40gmail.com-black?style=flat-square&logo=gmail&logoColor=white" /></a>
-</p>
+- Resumable multi-part downloads with a crash-safe **SQLite** queue that recovers cleanly after restarts.
+- Seamless Chrome/Edge browser extension communicating over a local **Axum / Tokio** API.
+- Bilingual **English & Arabic** native UI with **egui**.
 
-*Arabic: native · English: professional working proficiency, written and technical*
+---
+
+### 3. [AD-Quran](https://github.com/AboElsid/AD-Quran) · `Native GPU Quran & Podcasts App`
+> Lightweight, ad-free Windows Quran & Islamic Podcasts player built in **Rust + egui + rodio** — no WebView2 bloat.
+
+- 114 surahs × 20 reciters with offline favorites caching, audio enhancer, and Discord Rich Presence.
+- Smart **adaptive Khatma planner** (automatically recalculates remaining daily reading if you miss a day), Azkar counter, Arabic-normalized search, and prayer-time tray notifications.
+
+---
+
+### 4. Mira Voice Interface · `Assistive AI for Impaired Speech (2022–Present)`
+> Solo-built assistive voice command engine enabling people with speech impairments (lisps, rhotacism, cleft palate, cerebral palsy) to use voice commands mainstream engines reject.
+
+- **Phonetic-distance matching** using weighted edit-distance over articulatory features instead of brittle exact-word matching, plus a per-speaker consistency guard against false triggers.
+- Full Arabic normalization (diacritics, hamza, ta-marbuta), 100% on-device for privacy, lightweight **C++** Windows taskbar UI, smart-home control (**Broadlink IR / Tuya**), and a **28-case regression suite**.
+
+---
+
+### 5. [Marsa Matrouh](https://marsa-matrouh.site) · `Android App & Edge Backend`
+> Full end-to-end production build: native Android client (**Java**) with offline caching & background workers, backed by **Cloudflare Workers + Hono + D1 (SQLite) + R2**, featuring an InstaPay-style QR payment flow secured with **PBKDF2 / AES-GCM**.
+
+---
+
+## 🔬 Active R&D
+
+- **Nefertiti — Offline Neuro-Symbolic Conversational Engine (`Python · Knowledge Graphs`):** Exploring whether a pure neuro-symbolic architecture (not an LLM wrapper) can hold memory-aware Egyptian Arabic conversations offline on CPU — ~90 modules, dialect-lexicon pipeline (Franco-Arabic + stemming), lexicon scaled from **7.5k → 91k entries**.
+
+---
+
+## 🎮 Commercial & Freelance Track Record (`2014–Present`)
+
+- **AD WATCH (3 years):** Large-scale commercial FiveM wearable-OS platform — lock screen, control centre, app store, SOS/vitals, vehicle remote, SQL-backed multiplayer sync, 3-language support.
+- **Custom Tebex Store Engines (4 years):** Bespoke Twig / HTML / SCSS / JS store templates for international gaming communities.
+- **Real-Time & Data Systems:** Live in-game kills/deaths scoreboard overlay, multi-source earthquake early-warning wave estimator, custom WordPress themes (PHP), and a self-hosted streaming platform with custom player.
+
+---
+
+## 🛠️ Technical Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Systems & Desktop** | `Rust` · `egui` · `Tokio` · `Axum` · `rodio` · `C# / WPF (.NET 8)` · `C++` · `WASAPI` |
+| **Backend & Edge** | `TypeScript` · `Cloudflare Workers` · `Hono` · `Node.js` · `D1 / SQLite` · `R2` · `REST APIs` · `Web Crypto` |
+| **Mobile & Frontend** | `Native Android (Kotlin / Java)` · `HTML5` · `CSS3 / SCSS` · `Twig` · `RTL & Bilingual UI` · `WCAG` |
+| **AI, NLU & Scripting** | `Python` · `Arabic NLU` · `Computational Phonetics` · `Knowledge Graphs` · `Lua` · `PHP` · `IoT (Broadlink IR, Tuya)` |
+
+---
+
+## 📫 Let's Build Something Real
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-dev.ad--studios.site-FF334B?style=for-the-badge&labelColor=161012)](https://dev.ad-studios.site/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fadstudios-1E0D11?style=for-the-badge&logo=linkedin&logoColor=FF334B)](https://www.linkedin.com/in/adstudios)
+[![Email](https://img.shields.io/badge/Email-aboelsid00@gmail.com-1E0D11?style=for-the-badge&logo=gmail&logoColor=FF334B)](mailto:aboelsid00@gmail.com)
+
+*Arabic (Native) · English (Professional, written & technical)*
+
+</div>
