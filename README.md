@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner-v3.svg" alt="Sayed Ahmed · Dr.AD - AD STUDIO" width="100%" />
+<img src="assets/banner-v4.svg" alt="Sayed Ahmed · Dr.AD - AD STUDIO" width="100%" />
 
 <br />
 
-<img src="https://raw.githubusercontent.com/AboElsid/Sayed-Ahmed/main/assets/metrics.svg?v=1" alt="Engineering Metrics" width="100%" />
+<img src="assets/metrics-v2.svg" alt="Engineering Metrics" width="100%" />
 
 <br /><br />
 
