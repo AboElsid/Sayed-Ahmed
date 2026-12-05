@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#140B0E"/>
+      <stop offset="100%" stop-color="#0B080A"/>
+    </linearGradient>
+    <linearGradient id="neonTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF334B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF4D62" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FF334B" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="96" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="96" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="1.8" fill="url(#neonTop)"/>
+    <rect x="0" y="0" width="4" height="96" fill="#FF334B"/>
+  </g>
+  <rect x="0.6" y="0.6" width="1198.8" height="94.8" rx="13.4" stroke="#FF334B" stroke-opacity="0.22" stroke-width="1.2"/>
+  <text x="26" y="30" fill="#FF334B" font-family="Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">ACCESSIBILITY &amp; ASYNC-FIRST ENGINEERING WORKFLOW</text>
+  <text x="26" y="55" fill="#E6D2D5" font-family="'Segoe UI', sans-serif" font-size="14">I have a hearing impairment and do not take voice or video-call interviews. I operate 100% independently and at high velocity through written channels</text>
+  <text x="26" y="77" fill="#A68B90" font-family="'Segoe UI', sans-serif" font-size="13.5">(GitHub, Slack, Discord, Docs, PRs, Tickets) and welcome text-based interviews, async technical assessments, or live-captioned/chat evaluations.</text>
+</svg>

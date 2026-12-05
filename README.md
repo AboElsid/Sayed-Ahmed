@@ -8,23 +8,21 @@
 
 <br /><br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-dev.ad--studios.site-FF334B?style=for-the-badge&labelColor=161012&logo=googlechrome&logoColor=FF334B)](https://dev.ad-studios.site/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-adstudios-1E0D11?style=for-the-badge&logo=linkedin&logoColor=FF334B)](https://www.linkedin.com/in/adstudios)
-[![Email](https://img.shields.io/badge/Email-aboelsid00@gmail.com-1E0D11?style=for-the-badge&logo=gmail&logoColor=FF334B)](mailto:aboelsid00@gmail.com)
-[![Discord](https://img.shields.io/badge/Discord-ad__studios2-1E0D11?style=for-the-badge&logo=discord&logoColor=FF334B)](https://discord.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-dev.ad--studios.site-FF334B?style=for-the-badge&labelColor=0E0A0C&logo=googlechrome&logoColor=FF334B)](https://dev.ad-studios.site/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-adstudios-150A0D?style=for-the-badge&labelColor=0E0A0C&logo=linkedin&logoColor=FF334B)](https://www.linkedin.com/in/adstudios)
+[![Email](https://img.shields.io/badge/Email-aboelsid00@gmail.com-150A0D?style=for-the-badge&labelColor=0E0A0C&logo=gmail&logoColor=FF334B)](mailto:aboelsid00@gmail.com)
+[![Discord](https://img.shields.io/badge/Discord-ad__studios2-150A0D?style=for-the-badge&labelColor=0E0A0C&logo=discord&logoColor=FF334B)](https://discord.com)
 
-![Location](https://img.shields.io/badge/Egypt-UTC%2B2-2D141A?style=flat-square)
-![Availability](https://img.shields.io/badge/Open_to-Remote_Full--Time_%2F_Contract-B91C1C?style=flat-square)
-![Workflow](https://img.shields.io/badge/Communication-100%25_Written_%2F_Async-2D141A?style=flat-square)
-![Shipping Since](https://img.shields.io/badge/Paid_Work_Since-2014-2D141A?style=flat-square)
+![Location](https://img.shields.io/badge/Egypt-UTC%2B2-150A0D?style=flat-square&labelColor=0E0A0C)
+![Availability](https://img.shields.io/badge/Open_to-Remote_Full--Time_%2F_Contract-FF334B?style=flat-square&labelColor=0E0A0C)
+![Workflow](https://img.shields.io/badge/Communication-100%25_Written_%2F_Async-150A0D?style=flat-square&labelColor=0E0A0C)
+![Shipping Since](https://img.shields.io/badge/Paid_Work_Since-2014-150A0D?style=flat-square&labelColor=0E0A0C)
 
 </div>
 
 ---
 
-> [!IMPORTANT]
-> **♿ Accessibility & Async-First Engineering Workflow**
-> I have a hearing impairment and do not take voice or video-call interviews. I operate **100% independently and at high velocity** through written channels (GitHub, Slack, Discord, Docs, PRs, Tickets) and welcome **text-based interviews, async technical assessments, or live-captioned/chat evaluations**.
+<img src="assets/accessibility.svg" alt="Accessibility & Async-First Engineering Workflow" width="100%" />
 
 ---
 
@@ -141,10 +139,10 @@
 
 | Layer | Technologies |
 | :--- | :--- |
-| **01 · Systems & Native** | ![Rust](https://img.shields.io/badge/Rust-1E0D11?style=for-the-badge&logo=rust&logoColor=FF334B) ![C#](https://img.shields.io/badge/C%23_%2F_.NET_8-1E0D11?style=for-the-badge&logo=dotnet&logoColor=FF334B) ![C++](https://img.shields.io/badge/C%2B%2B-1E0D11?style=for-the-badge&logo=cplusplus&logoColor=FF334B) ![Lua](https://img.shields.io/badge/Lua-1E0D11?style=for-the-badge&logo=lua&logoColor=FF334B) |
-| **02 · Frontend & Mobile** | ![React](https://img.shields.io/badge/React-1E0D11?style=for-the-badge&logo=react&logoColor=FF334B) ![TypeScript](https://img.shields.io/badge/TypeScript-1E0D11?style=for-the-badge&logo=typescript&logoColor=FF334B) ![Android](https://img.shields.io/badge/Android_(Kotlin%2FJava)-1E0D11?style=for-the-badge&logo=android&logoColor=FF334B) |
-| **03 · Backend, Edge & Data** | ![Node.js](https://img.shields.io/badge/Node.js-1E0D11?style=for-the-badge&logo=nodedotjs&logoColor=FF334B) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-1E0D11?style=for-the-badge&logo=cloudflare&logoColor=FF334B) ![Hono](https://img.shields.io/badge/Hono-1E0D11?style=for-the-badge&logo=hono&logoColor=FF334B) ![SQLite](https://img.shields.io/badge/SQLite_%2F_D1-1E0D11?style=for-the-badge&logo=sqlite&logoColor=FF334B) |
-| **04 · AI, NLU & Scripting** | ![Python](https://img.shields.io/badge/Python-1E0D11?style=for-the-badge&logo=python&logoColor=FF334B) ![PHP](https://img.shields.io/badge/PHP-1E0D11?style=for-the-badge&logo=php&logoColor=FF334B) |
+| **01 · Systems & Native** | ![Rust](https://img.shields.io/badge/Rust-120A0D?style=for-the-badge&logo=rust&logoColor=FF334B) ![C#](https://img.shields.io/badge/C%23_%2F_.NET_8-120A0D?style=for-the-badge&logo=dotnet&logoColor=FF334B) ![C++](https://img.shields.io/badge/C%2B%2B-120A0D?style=for-the-badge&logo=cplusplus&logoColor=FF334B) ![Lua](https://img.shields.io/badge/Lua-120A0D?style=for-the-badge&logo=lua&logoColor=FF334B) |
+| **02 · Frontend & Mobile** | ![React](https://img.shields.io/badge/React-120A0D?style=for-the-badge&logo=react&logoColor=FF334B) ![TypeScript](https://img.shields.io/badge/TypeScript-120A0D?style=for-the-badge&logo=typescript&logoColor=FF334B) ![Android](https://img.shields.io/badge/Android_(Kotlin%2FJava)-120A0D?style=for-the-badge&logo=android&logoColor=FF334B) |
+| **03 · Backend, Edge & Data** | ![Node.js](https://img.shields.io/badge/Node.js-120A0D?style=for-the-badge&logo=nodedotjs&logoColor=FF334B) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-120A0D?style=for-the-badge&logo=cloudflare&logoColor=FF334B) ![Hono](https://img.shields.io/badge/Hono-120A0D?style=for-the-badge&logo=hono&logoColor=FF334B) ![SQLite](https://img.shields.io/badge/SQLite_%2F_D1-120A0D?style=for-the-badge&logo=sqlite&logoColor=FF334B) |
+| **04 · AI, NLU & Scripting** | ![Python](https://img.shields.io/badge/Python-120A0D?style=for-the-badge&logo=python&logoColor=FF334B) ![PHP](https://img.shields.io/badge/PHP-120A0D?style=for-the-badge&logo=php&logoColor=FF334B) |
 
 ---
 
@@ -152,9 +150,9 @@
 
 ### 📫 Let's Build Something Real
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-dev.ad--studios.site-FF334B?style=for-the-badge&labelColor=161012)](https://dev.ad-studios.site/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fadstudios-1E0D11?style=for-the-badge&logo=linkedin&logoColor=FF334B)](https://www.linkedin.com/in/adstudios)
-[![Email](https://img.shields.io/badge/Email-aboelsid00@gmail.com-1E0D11?style=for-the-badge&logo=gmail&logoColor=FF334B)](mailto:aboelsid00@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-dev.ad--studios.site-FF334B?style=for-the-badge&labelColor=0E0A0C)](https://dev.ad-studios.site/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fadstudios-150A0D?style=for-the-badge&labelColor=0E0A0C&logo=linkedin&logoColor=FF334B)](https://www.linkedin.com/in/adstudios)
+[![Email](https://img.shields.io/badge/Email-aboelsid00@gmail.com-150A0D?style=for-the-badge&labelColor=0E0A0C&logo=gmail&logoColor=FF334B)](mailto:aboelsid00@gmail.com)
 
 <br />
 
