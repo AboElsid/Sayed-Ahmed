@@ -30,7 +30,7 @@
 
 ## 🧠 Engineering Ecosystem
 
-<img src="assets/ecosystem.svg" alt="AD STUDIO Engineering Ecosystem" width="100%" />
+<img src="assets/ecosystem-v2.svg" alt="AD STUDIO Engineering Ecosystem" width="100%" />
 
 ---
 
@@ -132,7 +132,7 @@
 | **`2007`** | Touched my first line of code — started tinkering with software, systems, and reverse-engineering workflows. |
 | **`2010`** | Shipped real multiplayer game scripts in **Lua** (`MTA:SA`) — where my systems & event-driven mindset began. |
 | **`2013–2014`** | Went all-in on software engineering (`2013`) and delivered my first paid freelance client contract (`2014`). |
-| **`2018–2022`** | Built **AD WATCH** (3-year commercial FiveM wearable-OS platform in `Lua / JS / SQL` with lock screen, app store, SOS/vitals, 3 languages) & **Custom Tebex Store Engines** (4 years of bespoke `Twig / SCSS / JS` storefronts) + real-time earthquake & scoreboard systems. |
+| **`2018–2022`** | Built large-scale commercial FiveM multiplayer systems (`Lua / JS / SQL`) & **Custom Tebex Store Engines** (4 years of bespoke `Twig / SCSS / JS` storefronts) + real-time earthquake & scoreboard systems. |
 | **`2022–Present`** | Founded **AD STUDIO** — shipping native **Rust / C# / C++** desktop apps, **React / Cloudflare Edge** platforms, **Native Android** apps, and **on-device Arabic Assistive AI**. |
 
 ---

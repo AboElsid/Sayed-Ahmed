@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0709"/>
+      <stop offset="50%" stop-color="#11090C"/>
+      <stop offset="100%" stop-color="#0B0709"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#150C0F"/>
+      <stop offset="100%" stop-color="#0D080A"/>
+    </linearGradient>
+    <linearGradient id="heroCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#220C12"/>
+      <stop offset="100%" stop-color="#12080B"/>
+    </linearGradient>
+    <linearGradient id="neonTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF334B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF4D62" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FF334B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wire" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF334B" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FF334B" stop-opacity="0.35"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FF334B" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <clipPath id="outer"><rect width="1200" height="460" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#outer)">
+    <rect width="1200" height="460" fill="url(#bg)"/>
+    <rect width="1200" height="460" fill="url(#grid)"/>
+    <rect x="0" y="0" width="1200" height="2" fill="url(#neonTop)"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="458.5" rx="15.25" stroke="#FF334B" stroke-opacity="0.2" stroke-width="1.5"/>
+
+    <!-- Column Labels -->
+    <text x="48" y="34" fill="#8C6B71" font-family="Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6">CORE IDENTITY</text>
+    <text x="366" y="34" fill="#8C6B71" font-family="Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6">3 ENGINEERING PILLARS</text>
+    <text x="774" y="34" fill="#8C6B71" font-family="Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6">SHIPPED PRODUCTS &amp; R&amp;D</text>
+
+    <!-- Connecting Wires: Hero -> Pillars -->
+    <path d="M 278 235 C 322 235, 322 105, 366 105" stroke="url(#wire)" stroke-width="2" fill="none"/>
+    <path d="M 278 235 L 366 235" stroke="url(#wire)" stroke-width="2" fill="none"/>
+    <path d="M 278 235 C 322 235, 322 365, 366 365" stroke="url(#wire)" stroke-width="2" fill="none"/>
+
+    <!-- Connecting Wires: Pillars -> Products -->
+    <!-- Pillar 1 -> AD-DM, AD-Quran, AD WATCH -->
+    <path d="M 676 105 C 725 105, 725 78, 774 78" stroke="url(#wire)" stroke-width="1.8" fill="none"/>
+    <path d="M 676 105 C 725 105, 725 144, 774 144" stroke="url(#wire)" stroke-width="1.8" fill="none"/>
+    <path d="M 676 105 C 725 105, 725 210, 774 210" stroke="url(#wire)" stroke-width="1.8" fill="none"/>
+    <!-- Pillar 2 -> Marsa Matrouh -->
+    <path d="M 676 235 C 725 235, 725 276, 774 276" stroke="url(#wire)" stroke-width="1.8" fill="none"/>
+    <!-- Pillar 3 -> Mira Live, Mira Voice -->
+    <path d="M 676 365 C 725 365, 725 342, 774 342" stroke="url(#wire)" stroke-width="1.8" fill="none"/>
+    <path d="M 676 365 C 725 365, 725 408, 774 408" stroke="url(#wire)" stroke-width="1.8" fill="none"/>
+
+    <!-- LEFT: Hero Node -->
+    <g transform="translate(48, 160)">
+      <rect width="230" height="150" rx="14" fill="url(#heroCard)" stroke="#FF334B" stroke-opacity="0.55" stroke-width="1.5"/>
+      <rect x="20" y="0" width="190" height="2" fill="url(#neonTop)"/>
+      <circle cx="24" cy="28" r="4" fill="#FF334B"/>
+      <text x="36" y="32" fill="#F3B4BC" font-family="Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">AD STUDIO</text>
+      <text x="20" y="70" fill="#FFFFFF" font-family="'Segoe UI', sans-serif" font-size="24" font-weight="800">Sayed Ahmed</text>
+      <text x="20" y="94" fill="#FF6B7B" font-family="Consolas, monospace" font-size="12.5" font-weight="600">Dr.AD · Self-Taught SWE</text>
+      <line x1="20" y1="110" x2="210" y2="110" stroke="#FF334B" stroke-opacity="0.2" stroke-width="1"/>
+      <text x="20" y="131" fill="#A68B90" font-family="'Segoe UI', sans-serif" font-size="12">Lua 2010 · Shipping since 2014</text>
+      <circle cx="230" cy="75" r="4.5" fill="#FF334B"/>
+    </g>
+
+    <!-- MIDDLE: Pillar 1 -->
+    <g transform="translate(366, 55)">
+      <rect width="310" height="100" rx="12" fill="url(#cardBg)" stroke="#FF334B" stroke-opacity="0.32" stroke-width="1.2"/>
+      <rect x="24" y="0" width="262" height="1.8" fill="url(#neonTop)"/>
+      <text x="20" y="30" fill="#FF334B" font-family="Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.3">01 · SYSTEMS &amp; NATIVE</text>
+      <text x="20" y="56" fill="#FFFFFF" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="700">Rust · C# / .NET 8 · C++ · Lua</text>
+      <text x="20" y="80" fill="#A68B90" font-family="'Segoe UI', sans-serif" font-size="12">GPU UI (egui) · WASAPI · SQLite · Zero Bloat</text>
+      <circle cx="0" cy="50" r="3.5" fill="#FF334B"/>
+      <circle cx="310" cy="50" r="3.5" fill="#FF334B"/>
+    </g>
+
+    <!-- MIDDLE: Pillar 2 -->
+    <g transform="translate(366, 185)">
+      <rect width="310" height="100" rx="12" fill="url(#cardBg)" stroke="#FF334B" stroke-opacity="0.32" stroke-width="1.2"/>
+      <rect x="24" y="0" width="262" height="1.8" fill="url(#neonTop)"/>
+      <text x="20" y="30" fill="#FF334B" font-family="Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.3">02 · FULL-STACK &amp; EDGE</text>
+      <text x="20" y="56" fill="#FFFFFF" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="700">React · TypeScript · Android</text>
+      <text x="20" y="80" fill="#A68B90" font-family="'Segoe UI', sans-serif" font-size="12">Cloudflare Workers · Hono · D1 · R2 · Node.js</text>
+      <circle cx="0" cy="50" r="3.5" fill="#FF334B"/>
+      <circle cx="310" cy="50" r="3.5" fill="#FF334B"/>
+    </g>
+
+    <!-- MIDDLE: Pillar 3 -->
+    <g transform="translate(366, 315)">
+      <rect width="310" height="100" rx="12" fill="url(#cardBg)" stroke="#FF334B" stroke-opacity="0.32" stroke-width="1.2"/>
+      <rect x="24" y="0" width="262" height="1.8" fill="url(#neonTop)"/>
+      <text x="20" y="30" fill="#FF334B" font-family="Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.3">03 · ASSISTIVE AI &amp; NLU</text>
+      <text x="20" y="56" fill="#FFFFFF" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="700">Python · ONNX · Phonetics</text>
+      <text x="20" y="80" fill="#A68B90" font-family="'Segoe UI', sans-serif" font-size="12">Live Captioning · Impaired Speech · Arabic NLU</text>
+      <circle cx="0" cy="50" r="3.5" fill="#FF334B"/>
+      <circle cx="310" cy="50" r="3.5" fill="#FF334B"/>
+    </g>
+
+    <!-- RIGHT: 6 Product Cards -->
+    <!-- 1. AD-DM -->
+    <g transform="translate(774, 52)">
+      <rect width="378" height="52" rx="10" fill="url(#cardBg)" stroke="#FF334B" stroke-opacity="0.25" stroke-width="1"/>
+      <circle cx="0" cy="26" r="3" fill="#FF334B"/>
+      <text x="18" y="23" fill="#FFFFFF" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="700">AD-DM</text>
+      <text x="74" y="23" fill="#FF6B7B" font-family="Consolas, monospace" font-size="11">Native Rust Download Manager</text>
+      <text x="18" y="41" fill="#9E8388" font-family="'Segoe UI', sans-serif" font-size="11.5">Rust · egui · Tokio · Axum · SQLite · yt-dlp · Browser Ext</text>
+    </g>
+
+    <!-- 2. AD-Quran -->
+    <g transform="translate(774, 118)">
+      <rect width="378" height="52" rx="10" fill="url(#cardBg)" stroke="#FF334B" stroke-opacity="0.25" stroke-width="1"/>
+      <circle cx="0" cy="26" r="3" fill="#FF334B"/>
+      <text x="18" y="23" fill="#FFFFFF" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="700">AD-Quran</text>
+      <text x="95" y="23" fill="#FF6B7B" font-family="Consolas, monospace" font-size="11">GPU-Accelerated Windows App</text>
+      <text x="18" y="41" fill="#9E8388" font-family="'Segoe UI', sans-serif" font-size="11.5">Rust · egui · rodio · Offline Caching · Adaptive Khatma</text>
+    </g>
+
+    <!-- 3. AD WATCH & Tebex -->
+    <g transform="translate(774, 184)">
+      <rect width="378" height="52" rx="10" fill="url(#cardBg)" stroke="#FF334B" stroke-opacity="0.25" stroke-width="1"/>
+      <circle cx="0" cy="26" r="3" fill="#FF334B"/>
+      <text x="18" y="23" fill="#FFFFFF" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="700">Lua &amp; Commercial Systems</text>
+      <text x="206" y="23" fill="#FF6B7B" font-family="Consolas, monospace" font-size="11">Freelance &amp; Stores</text>
+      <text x="18" y="41" fill="#9E8388" font-family="'Segoe UI', sans-serif" font-size="11.5">Lua (FiveM/MTA:SA) · Tebex · Twig · SCSS · JS · SQL</text>
+    </g>
+
+    <!-- 4. Marsa Matrouh -->
+    <g transform="translate(774, 250)">
+      <rect width="378" height="52" rx="10" fill="url(#cardBg)" stroke="#FF334B" stroke-opacity="0.25" stroke-width="1"/>
+      <circle cx="0" cy="26" r="3" fill="#FF334B"/>
+      <text x="18" y="23" fill="#FFFFFF" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="700">Marsa Matrouh</text>
+      <text x="130" y="23" fill="#FF6B7B" font-family="Consolas, monospace" font-size="11">Android + Edge Platform</text>
+      <text x="18" y="41" fill="#9E8388" font-family="'Segoe UI', sans-serif" font-size="11.5">Android (Java) · Workers · Hono · D1 · PBKDF2/AES-GCM</text>
+    </g>
+
+    <!-- 5. Mira Live -->
+    <g transform="translate(774, 316)">
+      <rect width="378" height="52" rx="10" fill="url(#cardBg)" stroke="#FF334B" stroke-opacity="0.25" stroke-width="1"/>
+      <circle cx="0" cy="26" r="3" fill="#FF334B"/>
+      <text x="18" y="23" fill="#FFFFFF" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="700">Mira Live</text>
+      <text x="90" y="23" fill="#FF6B7B" font-family="Consolas, monospace" font-size="11">Real-Time AR/EN Captioning</text>
+      <text x="18" y="41" fill="#9E8388" font-family="'Segoe UI', sans-serif" font-size="11.5">C# / WPF (.NET 8) · Kotlin · WASAPI Loopback · ONNX</text>
+    </g>
+
+    <!-- 6. Mira Voice & Nefertiti -->
+    <g transform="translate(774, 382)">
+      <rect width="378" height="52" rx="10" fill="url(#cardBg)" stroke="#FF334B" stroke-opacity="0.25" stroke-width="1"/>
+      <circle cx="0" cy="26" r="3" fill="#FF334B"/>
+      <text x="18" y="23" fill="#FFFFFF" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="700">Mira Voice &amp; Nefertiti</text>
+      <text x="176" y="23" fill="#FF6B7B" font-family="Consolas, monospace" font-size="11">Assistive AI &amp; R&amp;D</text>
+      <text x="18" y="41" fill="#9E8388" font-family="'Segoe UI', sans-serif" font-size="11.5">Python · C++ · Phonetic Edit-Distance · Knowledge Graphs</text>
+    </g>
+  </g>
+</svg>
