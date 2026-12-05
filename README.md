@@ -4,7 +4,7 @@
 
 <br />
 
-<img src="assets/metrics-v2.svg" alt="Engineering Metrics" width="100%" />
+<img src="assets/metrics-v3.svg" alt="Engineering Metrics" width="100%" />
 
 <br /><br />
 
