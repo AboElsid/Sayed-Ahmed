@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Sayed Ahmed · Dr.AD - AD STUDIO" width="100%" />
+<img src="https://raw.githubusercontent.com/AboElsid/Sayed-Ahmed/main/assets/banner.svg?v=2" alt="Sayed Ahmed · Dr.AD - AD STUDIO" width="100%" />
 
 <br /><br />
 
@@ -20,7 +20,7 @@
 
 ## 👋 About Me
 
-I'm **Sayed Ahmed** (`Dr.AD · AD STUDIO`) — a self-taught software engineer building **fast, native, offline-first software, edge backends, and assistive voice/captioning systems**.
+I'm **Sayed Ahmed** (`Dr.AD · AD STUDIO`) — a self-taught software engineer building **fast, native, offline-first software, React & Edge platforms, and assistive voice/captioning systems**.
 
 - Touched my first line of code in **2007**, shipped real multiplayer scripts in **2010** (Lua for MTA:SA), went all-in on software engineering in **2013**, and took my first paid freelance contract in **2014**.
 - Strongest at **deep, self-directed technical engineering** — taking complex products solo from architecture and low-level OS APIs (WASAPI, native Rust GPU UI, on-device ONNX/phonetic engines) to polished production releases.
@@ -92,7 +92,7 @@ I'm **Sayed Ahmed** (`Dr.AD · AD STUDIO`) — a self-taught software engineer b
 | :--- | :--- |
 | **Systems & Desktop** | `Rust` · `egui` · `Tokio` · `Axum` · `rodio` · `C# / WPF (.NET 8)` · `C++` · `WASAPI` |
 | **Backend & Edge** | `TypeScript` · `Cloudflare Workers` · `Hono` · `Node.js` · `D1 / SQLite` · `R2` · `REST APIs` · `Web Crypto` |
-| **Mobile & Frontend** | `Native Android (Kotlin / Java)` · `HTML5` · `CSS3 / SCSS` · `Twig` · `RTL & Bilingual UI` · `WCAG` |
+| **Mobile & Frontend** | `React` · `TypeScript` · `Native Android (Kotlin / Java)` · `HTML5` · `CSS3 / SCSS` · `Twig` · `RTL & Bilingual UI` · `WCAG` |
 | **AI, NLU & Scripting** | `Python` · `Arabic NLU` · `Computational Phonetics` · `Knowledge Graphs` · `Lua` · `PHP` · `IoT (Broadlink IR, Tuya)` |
 
 ---
