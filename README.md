@@ -32,17 +32,17 @@
 
 ```mermaid
 flowchart LR
-    AD["<b>Dr.AD · AD STUDIO</b><br/>Systems · Full-Stack · Assistive AI"]
+    AD["<b>Sayed&nbsp;Ahmed</b><br/>AD&nbsp;STUDIO<br/>Systems · Full&#8209;Stack<br/>Assistive&nbsp;AI"]
 
-    L1["<b>01 · SYSTEMS</b><br/>Rust · C#/.NET 8 · C++ · Lua"]
-    L2["<b>02 · FULL-STACK</b><br/>React · TypeScript · Android · Cloudflare"]
-    L3["<b>03 · ASSISTIVE AI</b><br/>Python · ONNX · Phonetics · Arabic NLU"]
+    L1["<b>01 · SYSTEMS</b><br/>Rust · C#/.NET&nbsp;8<br/>C++ · Lua"]
+    L2["<b>02 · FULL&#8209;STACK</b><br/>React · TypeScript<br/>Android · Cloudflare"]
+    L3["<b>03 · ASSISTIVE&nbsp;AI</b><br/>Python · ONNX<br/>Phonetics · Arabic&nbsp;NLU"]
 
-    P1["<b>AD-DM</b><br/>Native Rust Download Manager"]
-    P2["<b>AD-Quran</b><br/>GPU-Accelerated Windows App"]
-    P3["<b>Marsa Matrouh</b><br/>Android + Workers + D1 + QR Crypto"]
-    P4["<b>Mira Live</b><br/>Real-Time AR/EN Live Captioning"]
-    P5["<b>Mira Voice & Nefertiti</b><br/>Impaired Speech + 91k Arabic NLU"]
+    P1["<b>AD&#8209;DM</b><br/>Native Rust<br/>Download Manager"]
+    P2["<b>AD&#8209;Quran</b><br/>GPU&#8209;Accelerated<br/>Windows App"]
+    P3["<b>Marsa&nbsp;Matrouh</b><br/>Android · Workers<br/>D1 · QR&nbsp;Crypto"]
+    P4["<b>Mira&nbsp;Live</b><br/>Real&#8209;Time AR/EN<br/>Live Captioning"]
+    P5["<b>Mira&nbsp;Voice &amp; Nefertiti</b><br/>Impaired Speech<br/>Arabic&nbsp;NLU"]
 
     AD --> L1 & L2 & L3
     L1 --> P1 & P2
